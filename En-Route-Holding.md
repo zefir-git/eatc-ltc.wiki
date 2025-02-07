@@ -1,11 +1,13 @@
 Most approaches include published en-route holding patterns. Some of those are available in-game. To leave the hold and continue following the route, you can usually select <kbd>APP</kbd> on the hold waypoint.
 
+You are responsible for instructing aircraft to reduce to holding speed (where required) sufficiently in advance if you intend to place them in an en-route hold.
+
 ## London Heathrow `TIGER` Hold
 
 Traffic following the `ALESO 1H` STAR can enter en-route holding at `TIGER`.
 | Level Constraint | Speed Constraint |
 |------------------|------------------|
-| FL240–FL150      |                  |
+| FL240–FL150      | STD speeds       |
 
 ## London Heathrow `WCO` Hold
 
