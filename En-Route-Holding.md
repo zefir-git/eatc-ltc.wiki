@@ -1,4 +1,4 @@
-Most approaches include published en-route holding patterns. Some of those are available in-game. To leave the hold and continue following the route, you can usually select <kbd>APP</kbd> on the waypoint of the hold.
+Most approaches include published en-route holding patterns. Some of those are available in-game. To leave the hold and continue following the route, you can usually select <kbd>APP</kbd> on the hold waypoint.
 
 ## London Heathrow `TIGER` Hold
 
@@ -10,14 +10,13 @@ Traffic following the `ALESO 1H` STAR can enter en-route holding at `TIGER`.
 ## London Heathrow `WCO` Hold
 
 Traffic following the `NUGRA 1H`, `HON 1H`, or `FITBO 1H` STAR can enter en-route holding at `WCO` (Westcott).
-| Level Constraint | Speed Constraint     |
-|------------------|----------------------|
-| FL200–FL090      | 220 KIAS<sup>[1](#user-content-wco-speed)</sup> |
+| Level Constraint | Speed Constraint |
+|------------------|------------------|
+| FL200–FL150      | STD speeds       |
+| FL140–FL090      | 220 KIAS         |
 
 > [!NOTE]
-> No <kbd>APP</kbd> implemented; to continue to BNN, leave hold and DCT BNN. Descend to FL070 by BNN (max. speed 220 KIAS).
-
-<a name="wco-speed">1.</a> Up to and including FL140. STD speeds FL150 and above.
+> No <kbd>APP</kbd> implemented. To continue to `BNN` (Bovingdon), leave hold and DCT `BNN`. Descend to FL070 by `BNN`, maintaining a maximum speed of 220 KIAS.
 
 ## London Gatwick `ARNUN` Hold
 
