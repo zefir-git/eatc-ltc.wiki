@@ -27,6 +27,13 @@ Traffic following the `BARMI 1G`, `TEBRA 2G`, or `KONAN 2G` STAR can enter en-ro
 |------------------|------------------|
 | FL140–FL100      | 220 KIAS         |
 
+## London Gatwick `GWC` Hold
+
+Traffic following the `ABSAV 1G`, or `GWC 1G` STAR can enter en-route holding at `GWC` (Goodwood).
+| Level Constraint | Speed Constraint |
+|------------------|------------------|
+| FL130–FL090      | 220 KIAS         |
+
 ## London Stansted `VATON` Hold
 
 Traffic following the `TELTU 1L`, `AVANT 1L`, `BANVA 1L`, `SIRIC 1L` STAR can enter en-route holding at `VATON`.
