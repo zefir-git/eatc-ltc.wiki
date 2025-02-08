@@ -36,11 +36,11 @@ Climb to <mark>3000 ft</mark> on runway heading. After passing 2 NMI from THR RW
 
 ## London Luton
 
-## RWY 25
+### RWY 25
 
 Climb to <mark>3000 ft</mark> on runway heading. After passing 2 NMI from THR RWY 07, turn left onto track <mark>90°</mark>.
 
-## RWY 07
+### RWY 07
 
 Climb to <mark>3000 ft</mark>, <mark>DCT `LUT`</mark> and enter hold.
 
