@@ -55,3 +55,9 @@ Climb to <mark>2000 ft</mark> on runway heading. After passing 5.5 NMI from THR 
 ### RWY 09
 
 Climb to <mark>2000 ft</mark> on runway heading. After passing 5.5 NMI from THR RWY 27, turn left <mark>DCT `LCY`</mark>.
+
+## London Southend
+
+### RWY 27/05
+
+Climb straight ahead to <mark>2000</mark> or 1MIN after passing NDB(L) SND, whichever is the later, turn <mark>right to NDB(L) SND</mark> at 2000.
