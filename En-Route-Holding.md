@@ -9,9 +9,9 @@ Traffic following the `ALESO 1H` STAR can enter en-route holding at `TIGER`.
 |------------------|------------------|
 | FL240–FL150      | STD speeds       |
 
-## London Heathrow `WCO` Hold
+## London Heathrow `WEZKO` Hold
 
-Traffic following the `NUGRA 1H`, `HON 1H`, or `FITBO 1H` STAR can enter en-route holding at `WCO` (Westcott).
+Traffic following the `NUGRA 2H`, `HON 2H`, or `FITBO 2H` STAR can enter en-route holding at `WEZKO`.
 | Level Constraint | Speed Constraint |
 |------------------|------------------|
 | FL200–FL150      | STD speeds       |
